@@ -1,0 +1,16 @@
+# compiled binaries
+math_program
+*.out
+*.o
+*.obj
+
+# Python virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# editor/IDE stuff
+.vscode/
+.idea/
+.DS_Store
+
